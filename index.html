@@ -1,8 +1,54 @@
 <!DOCTYPE html>
-<html>
-<head><style>
-</style></head>
+<html lang="en" data-mood="">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Andrew McKnight — amcknight.ca</title>
+<meta name="description" content="Andrew McKnight — engineer of distributed systems and weird-science apparatus. Vancouver, BC." />
+<link rel="stylesheet" href="styles.css" />
+<script>document.documentElement.classList.add('js');</script>
+</head>
 <body>
-<p><a href="https://mangort.com">Check it out</a></p>
+
+<!-- ============ STUDY ROOM (masthead + frontispiece) ============ -->
+<div class="room room--study" data-screen-label="frontispiece">
+  <header class="masthead">
+    <div class="masthead-bar mono">
+      <span><a href="#top">Amcknight.ca</a></span>
+      <span class="coords" id="coords" title="Vancouver, BC">49.2827&deg; N · 123.1207&deg; W</span>
+      <span>Codex · MMXXVI</span>
+    </div>
+    <hr class="rule-double" style="margin-top:14px" />
+  </header>
+
+  <section class="front" id="top">
+    <div class="front-lede">
+      <div class="overline mono">Frontispiece · Fig. I</div>
+      <h1>
+        <span class="given">Andrew</span>
+        McKnight
+      </h1>
+      <p class="subtitle">Engineer of distributed systems &amp; weird-science apparatus.</p>
+      <p class="standfirst">
+        I build <span class="gloss" data-gloss="Crawl infrastructure at 10M+ pages/day; Spark/Hadoop pipelines; warehouses that don't fall over.">infrastructure that moves a lot of data without complaint</span>,
+        and — on my own time — strange instruments: an artificial chemistry that
+        replicates itself, a formal grammar for utility and gambles, a memory-watcher
+        that times Mario.
+      </p>
+    </div>
+
+    <figure class="plate front-plate">
+      <div class="plate-img" id="frontispiece-plate" title="Homo distributus">
+        <img src="images/figure-star.jpg" alt="A star-headed figure, after Remedios Varo" />
+      </div>
+      <figcaption class="plate-cap mono">
+        <span>Pl. I</span>
+        <em>Homo distributus</em>
+        <span>v.2026</span>
+      </figcaption>
+    </figure>
+  </section>
+</div>
+
 </body>
 </html>
