@@ -4,6 +4,6 @@
   "version": "1.0.0",
   "description": "amcknight.ca — the Codex personal site",
   "scripts": {
-    "dev": "live-server --port=8080 --no-browser ."
+    "dev": "npx --yes live-server --port=8000 --no-browser ."
   }
 }
