@@ -1,0 +1,8 @@
+# local dev / tooling
+node_modules/
+.playwright-mcp/
+*.jpeg
+*.png.bak
+
+# design reference — unlicensed placeholder art + React authoring panel, never shipped
+Personal Website (amcknight.ca)/
