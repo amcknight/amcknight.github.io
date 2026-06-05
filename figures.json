@@ -1,0 +1,8 @@
+{
+  "intervalMs": 6500,
+  "figures": [
+    { "src": "images/figure-star.jpg",       "alt": "Star-headed figure",           "credit": "artist — to be credited" },
+    { "src": "images/figure-star-green.png",  "alt": "Star-headed figure, verdigris", "credit": "artist — to be credited" },
+    { "src": "images/figure-star-violet.png", "alt": "Star-headed figure, dusk",      "credit": "artist — to be credited" }
+  ]
+}
